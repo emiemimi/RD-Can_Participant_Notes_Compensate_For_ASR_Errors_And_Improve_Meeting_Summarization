@@ -1,0 +1,8 @@
+The meeting discusses the design of a universal remote control that can control various devices, including TVs and video players.
+The team decides to focus on creating a user-friendly design that is accessible to a wide range of consumers, including older adults.
+They also discuss the importance of incorporating the company's corporate image into the design, including the use of a trendy and fashionable aesthetic.
+The team considers using a flip-top design, which would feature main functions on the top and complex functions in the middle.
+They also explore the use of a touchscreen interface, which could simplify the interaction with the device.
+The team reviews market research findings, which indicate that consumers often lose remote controls or struggle with complex functions.
+They also discuss the potential benefits of incorporating features such as speech recognition and video plus.
+The team concludes by outlining the project requirements, including the need for a rechargeable battery and a simple design that is easy to use.

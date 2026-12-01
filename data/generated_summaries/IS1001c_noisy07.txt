@@ -1,0 +1,5 @@
+The meeting discussed the design of a new remote control, focusing on its concept, user interface, and innovative features.
+The team considered a banana-shaped design with a wheel on top and buttons on the side, aiming to make it both easy to use and technologically innovative.
+They also discussed the use of a spongy material, standard battery, and chip-on-print components.
+The meeting concluded with a decision to work on the spec until the next meeting and then proceed with user interface design and product evaluation.
+The team agreed to work together to ensure the product meets user requirements and fits the company's design philosophy.

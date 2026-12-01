@@ -1,0 +1,7 @@
+A meeting is held to discuss the design of a new remote control product.
+The company wants to incorporate the corporate color and slogan, and to keep the design simple to avoid complexity and long production times.
+The meeting attendees discuss the current state of remote control technology and the need for a more user-friendly and fashionable design.
+They also consider the use of voice recognition and other advanced features.
+The attendees agree to aim the product at the 15-35 age group and to include the most basic functions, such as on/off, channel control, and volume control.
+They also discuss the need to categorize controls into three buckets: audio, video, and device.
+The meeting concludes with a plan to proceed with the design and development of the product, with specific tasks assigned to each attendee.

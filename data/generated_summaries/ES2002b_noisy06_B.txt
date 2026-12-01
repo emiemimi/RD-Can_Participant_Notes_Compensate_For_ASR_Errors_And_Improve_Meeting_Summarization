@@ -1,0 +1,5 @@
+The meeting discussed the functional design of a remote control product, focusing on user requirements, technical functions, and working design.
+The team agreed to target the 15-35 age group and aim for a simple design that is easy to use.
+Key features to be included were a user interface, logic, transmitter, and receiver, with the possibility of incorporating voice recognition.
+The team also decided to restrict the use of traditional technologies and prioritize the development of a user-friendly interface.
+The meeting concluded with a plan for each team member to focus on their respective tasks, including the industrial designer, user interface designer, and marketing expert.

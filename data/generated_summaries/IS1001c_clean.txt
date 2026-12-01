@@ -1,0 +1,10 @@
+The team conducted a concept design meeting to discuss the development of a remote control.
+They reviewed previous decisions, including a simple interface and no LCD or voice features.
+The Industrial Designer presented a simple design with a wheel control and standard push buttons, but noted that the wheel sensor is expensive.
+The Market Expert suggested using a spongy material for the remote control, citing the trend of fruits and vegetables in design.
+The team discussed making the remote control in the shape of a banana, with a wheel on top and buttons on the side.
+They agreed on a design concept, including a standard battery, chip imprint, and symmetrical layout with buttons on one side and the wheel on the other.
+The team decided to work on the design aspects until the next meeting and prepare a prototype.
+The User Interface Designer will work with the Industrial Designer to create the final design and evaluate the product's usability.
+The team will receive further instructions via email.
+The meeting concluded with a discussion on the design concept and a plan for the next steps in the development process.

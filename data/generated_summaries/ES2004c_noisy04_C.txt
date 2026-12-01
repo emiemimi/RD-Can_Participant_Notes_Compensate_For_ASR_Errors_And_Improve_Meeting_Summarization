@@ -1,0 +1,5 @@
+The meeting focused on the design and development of a remote control.
+The team discussed various features, including the use of kinetic charging, LCD displays, and voice recognition.
+They also considered the physical design, with options such as a flip-top shell, rubberized buttons, and a spongy feel.
+The team decided to incorporate a GUI interface, with icons and buttons that can be touched to control the TV.
+They also discussed the use of materials, such as plastic and titanium, and the importance of making the design look and feel

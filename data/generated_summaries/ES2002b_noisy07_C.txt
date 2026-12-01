@@ -1,0 +1,8 @@
+The meeting discussed the design and functionality of a new remote control for a TV system.
+The team decided to aim the product at the 15-35 age bracket, targeting young professionals with expandable income.
+They narrowed down the functions to the basics, including +/- channel and volume, power, and a numerical keypad.
+An extra drawer was added to hold advanced functions that are not essential.
+The team also categorized the controls into three groups: Audio, Video, and Device.
+The design should be visually appealing, ergonomic, and easy to use.
+The team agreed to finalize the product's features and design in the next meeting.
+The project's next steps were discussed, with the industrial designer, user interface designer, and marketing team to work on their respective tasks.

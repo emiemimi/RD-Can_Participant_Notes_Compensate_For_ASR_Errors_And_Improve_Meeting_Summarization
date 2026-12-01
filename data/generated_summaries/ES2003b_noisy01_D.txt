@@ -1,0 +1,6 @@
+The meeting focused on the design of a new remote control, aiming to make it more user-friendly and innovative.
+The group discussed various design options, including a minimalist approach with a joystick and LCD screen, and the feasibility of adding a small transmitter to locate the remote.
+They also considered the importance of taking into account user preferences and feedback from previous research.
+Key findings from the research included that people often lose their remote controls, are frustrated with complex remotes, and would be willing to pay extra for voice recognition software.
+The group also discussed the possibility of incorporating a button or joystick to navigate menus and the idea of using a small LCD screen to display information.
+Tasks were assigned to each person to work on for the next meeting, with the goal of creating a unique and user-friendly remote control design.

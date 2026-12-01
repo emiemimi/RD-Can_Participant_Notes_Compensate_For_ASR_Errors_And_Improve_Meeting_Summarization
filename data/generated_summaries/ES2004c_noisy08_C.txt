@@ -1,0 +1,8 @@
+The meeting discussed the conceptual design of a remote control, focusing on its physical design and user interface.
+Key decisions made include using a flip-top design, LCD display on the top, and rubberized buttons on the bottom.
+The team also considered using voice recognition, but decided to prioritize other features.
+The design should have a fancy look and feel, and incorporate a company logo.
+The color scheme will be based on vegetable and fruit colors.
+The team discussed various components, including batteries, charging options, and circuit boards.
+The decision to use a standard AA or AAA battery was reconsidered, and a rechargeable battery option was chosen instead.
+The team also discussed the cost implications of various design choices.

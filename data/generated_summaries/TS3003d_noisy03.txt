@@ -1,0 +1,5 @@
+The meeting discusses the design and development of a remote control.
+The team reviews the existing design, suggests changes, and evaluates the feasibility of implementing a scroll wheel.
+They also discuss the financial constraints and the need to reduce production costs while maintaining the usability and functionality of the remote control.
+The team decides to keep the single curve design and to focus on the LCD screen.
+They also discuss the importance of learnability and recordability in the design, and evaluate the project's progress and outcomes.

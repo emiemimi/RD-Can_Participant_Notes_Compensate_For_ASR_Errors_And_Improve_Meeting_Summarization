@@ -1,0 +1,6 @@
+The meeting discussed the design of a new remote control device, focusing on simplicity and ease of use.
+The company wants to keep the design simple to avoid delays in production.
+The team brainstormed ideas and decided to use a modular design, separating basic and advanced functions.
+They also considered using infrared technology and voice recognition.
+The team agreed to aim the product at the 15-35 age group, targeting young professionals who are familiar with technology and willing to pay a premium for a high-quality remote control.
+The meeting concluded with a plan to break down the controls into three categories: audio, video, and device, and to discuss further development in the next 30 minutes.

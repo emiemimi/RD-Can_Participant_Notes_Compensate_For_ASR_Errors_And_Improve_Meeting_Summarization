@@ -1,0 +1,7 @@
+An informal meeting about designing a remote control was held, focusing on its usability and functionality.
+The team discussed the importance of making the remote control original, user-friendly, and visually appealing.
+They examined different design concepts, including a touchscreen and rechargeable battery options.
+The discussion centered around creating a remote control that can be used for multiple devices, such as TVs and DVD players, with a clear and intuitive layout.
+The team also considered the remote control's durability and ease of use, including the option to fold it open or have a recharge station.
+Ideas for unique features, such as games and a rechargeable battery, were also proposed.
+The team concluded the meeting with a task list, including the creation of a user requirements specification document for the next meeting. }

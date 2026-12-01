@@ -1,0 +1,6 @@
+The meeting discussed the design and development of a new remote control for a TV, with a focus on user interface and functionality.
+The team considered various design approaches, including a user-focused design, a more programmable design, and the use of a joystick and LCD screen.
+They also discussed the possibility of incorporating voice recognition software and a small microphone for sound feedback.
+The team decided to go for a more minimalist approach, with a small joystick and a limited number of buttons, and to explore the use of a small transmitter to locate the remote control.
+They also discussed the importance of testing and gathering user feedback to inform the design.
+The meeting notes highlighted the need for a more structured and focused approach to managing the meeting, but the team felt that they made progress and have a clear direction for the next stage of the project.

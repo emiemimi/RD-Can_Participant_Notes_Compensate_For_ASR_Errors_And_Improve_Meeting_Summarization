@@ -1,0 +1,2 @@
+The meeting discusses the design of a remote control for a TV.
+The team reviews the investigation and decisions made in previous meetings, including the use of a simple interface, a

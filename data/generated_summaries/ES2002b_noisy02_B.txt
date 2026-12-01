@@ -1,0 +1,6 @@
+The meeting discussed the design of a remote control product, focusing on user requirements, technical functions, and working design.
+The team aimed to finalize the product's features and target audience, which was identified as the 15-35 age bracket.
+Three categories for organizing the product's functions were proposed: audio, video, and device.
+The team also discussed the importance of simplicity and ease of use, considering the inclusion of advanced features such as voice recognition.
+The meeting concluded with a plan to create a project document folder and to assign tasks for the next meeting.
+The team will resume the discussion on the three categories and finalize the product's design.

@@ -1,0 +1,9 @@
+The meeting discusses the design of a new remote control.
+The team wants to create a simple and easy-to-use device that can be configured to the user's preferences.
+They consider various features such as voice commands, button layout, and ergonomic design.
+The team also discusses the importance of making the remote control easy to find and use, as many users find current remote controls too complex and difficult to use.
+They decide to focus on creating a remote control specifically for TV, as it is a more marketable and simpler design.
+The team agrees that the remote control should have a simple layout with clear and intuitive buttons, including a previous channel button, volume button, and mute button.
+They also discuss the use of incremental and DG buttons, as well as the possibility of adding a wheel or ball for incremental control.
+The team decides to prioritize ease of use and simplicity over more complex features, and to create a remote control that is easy to use and find.
+They schedule a next meeting and assign tasks to each team member.

@@ -1,0 +1,7 @@
+The meeting was held to discuss the design of a new remote control.
+Frank presented research on user behavior and preferences, highlighting the importance of aesthetics and user interface design.
+He suggested that the remote control should be designed for users between 16 and 45 years old, as they are more critical and willing to spend money on a fancy design.
+The team discussed the inclusion of teletext, data text, and other features, with some members arguing that they are no longer relevant due to the increasing availability of internet access on TVs.
+Others suggested that they could be beneficial, especially for elderly users who may need help with navigation.
+The team also discussed the use of a docking station, LCD screen, and touch screen, with some members suggesting that they could be too expensive.
+The meeting concluded with a plan to focus on the initial design of the components and set, taking into account the target group and requirements discussed during the meeting.

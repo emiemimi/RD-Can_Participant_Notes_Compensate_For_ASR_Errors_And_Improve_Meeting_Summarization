@@ -1,0 +1,7 @@
+The meeting focused on designing a remote control for TVs and other devices.
+The team discussed the importance of a user-focused design, simplifying the interface, and eliminating unnecessary features.
+They also considered incorporating voice recognition and joystick functionality.
+The design should be intuitive and easy to use, with a minimal number of buttons and a clear layout.
+The team needs to decide on the final design and make a decision on the inclusion of voice recognition and joystick features.
+Additionally, they should consider the manufacturing costs and the feasibility of the design.
+The meeting concluded with a task list for each team member to work on for the next meeting.

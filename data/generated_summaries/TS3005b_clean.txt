@@ -1,0 +1,5 @@
+The meeting discusses the design of a new remote control for a television set.
+The attendees agree to focus on a design that is easy to use, with an LCD screen and minimal buttons.
+The remote control should be able to adjust its buttons according to the user's needs, and should have features such as speech recognition, mute button, and a separate menu for teletext.
+The attendees also discuss the importance of the remote control's appearance, with 80% of users finding it ugly and 80% willing to spend more money on a fancy remote.
+The meeting concludes with the decision to implement an LCD screen, docking station, and possibly speech recognition, with a focus on ease of use and a unique selling point.

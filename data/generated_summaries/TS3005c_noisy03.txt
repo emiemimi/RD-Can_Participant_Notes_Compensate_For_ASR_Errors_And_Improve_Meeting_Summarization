@@ -1,0 +1,9 @@
+The meeting discussed the design of a new remote control with speech recognition.
+The presenter showed examples of possible designs, including a single-curve rubber remote with an LCD screen.
+The team discussed various aspects of the design, including the shape, size, and material of the remote, as well as the interface and buttons.
+They also considered the use of rechargeable batteries and a chip-on-print technology.
+The team decided to use a rechargeable battery and to include a microphone in the remote.
+They also discussed the user interface, including the use of a scroll wheel and a menu system.
+The team decided to use a silver or black color scheme with a standard color.
+They also decided to include a standard color, such as red or yellow, to differentiate it from other remotes.
+The meeting concluded with a discussion of the next steps, including the creation of a project folder and the assignment of tasks to team members.

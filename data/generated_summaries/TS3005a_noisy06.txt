@@ -1,0 +1,8 @@
+The meeting transcript describes a project meeting for a remote control design project.
+The project manager, Blum, introduces the team and explains the project's objectives and phases.
+The team discusses the design of the remote control, with ideas ranging from minimalist to fun and interactive.
+They also discuss the importance of user-friendliness and the need to consider international markets.
+The team decides to aim for a selling price of 25 euros and hopes to achieve 50 million euros in sales.
+They also discuss the technical aspects of the project, including the integration of buttons and the use of smartboards.
+The meeting concludes with a plan for individual tasks and a timeline for the next meeting.
+The team is tasked with creating a user requirement specification and technical functionality sign, and they will receive instructions and a personal coach to guide them.

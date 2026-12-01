@@ -1,0 +1,7 @@
+The meeting discussed the design and development of a new remote control product.
+The team presented various concepts, including a design that incorporates changeable covers and a display.
+They also discussed the importance of user experience and ease of use, as well as the need for a remote control that stands out from others in terms of design and functionality.
+The team discussed the feasibility of implementing speech recognition and other advanced features, such as a scrolling wheel and a display that indicates battery life.
+They also considered the cost implications of these features and the potential for using more affordable materials, such as plastic, instead of wood.
+The team decided to create two prototypes, one with a more advanced design and one with a more basic design, to compare and find a compromise between the two.
+The next meeting will focus on designing the remote control's user interface and determining the final design and features of the product.

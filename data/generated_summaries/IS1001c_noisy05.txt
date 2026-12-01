@@ -1,0 +1,7 @@
+The meeting discusses the design of a remote control, focusing on the concept, user interface, and innovative features.
+The team agrees to simplify the design, remove features such as LCD and voice control, and prioritize ease of use.
+They also discuss the use of a wheel on the top and a spongy, banana-shaped case.
+The team decides to keep the wheel and use a standard battery.
+The meeting concludes with the decision to work on the specifications until the next meeting and prepare a prototype for evaluation.
+The team also discusses the need for the product to be innovative, easy to use, and visually appealing, incorporating trends such as foot-shaped or vegetable-shaped designs and materials.
+The team agrees that the banana-shaped design is a good concept and will continue to work on it.

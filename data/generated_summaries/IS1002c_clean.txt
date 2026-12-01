@@ -1,0 +1,7 @@
+The meeting discussed the design and features of a new remote control.
+The team considered various options for power sources, including batteries, hand dynamo, solar cells, and a power cradle.
+They also debated the use of a scroll wheel, with some team members thinking it was a unique feature, while others believed it was too expensive and not very usable.
+The team ultimately decided to include a scroll wheel with a mode indicator and back-lit buttons.
+They also discussed the cost and pricing of the product, with a target market of €35-€50.
+The team agreed to come up with a design proposal and cost estimate for the next meeting.
+The meeting was concluded with a positive note, with the team feeling that they had made progress on the project.

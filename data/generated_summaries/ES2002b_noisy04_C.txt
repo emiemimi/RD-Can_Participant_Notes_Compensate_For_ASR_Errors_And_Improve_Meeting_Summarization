@@ -1,0 +1,8 @@
+The meeting focused on finalizing the design of a remote control device.
+The target audience was identified as young professionals between the ages of 15 and 35.
+The device will have basic functions such as channel and volume control, power (standby), and a numerical keypad for skipping between channels.
+An extra drawer will be included to hold additional functions not considered essential.
+The device will be categorized into three groups: Audio (mute, surround sound), Video (colour, contrast), and Device (standby, channel +/-).
+Voice recognition was discussed as a potential feature, but the group decided to focus on the basics and include it as an optional feature in the future.
+The team will continue to work on the design, with the industrial designer focusing on the components and marketing, and the interface designer working on the user experience.
+The meeting concluded with a discussion on the importance of clarity and a plan to review the design in 30 minutes.}

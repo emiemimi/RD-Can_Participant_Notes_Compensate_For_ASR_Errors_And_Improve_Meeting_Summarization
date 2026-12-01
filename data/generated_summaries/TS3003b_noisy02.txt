@@ -1,0 +1,6 @@
+The meeting focused on designing a new remote control that would cater to a specific target audience of elderly people aged 40 and above.
+Frank Comphone presented research findings indicating that 75% of people find remotes ugly and 50% only use 10% of the buttons.
+He suggested designing a remote with a touch screen, emphasizing important functions, and making it robust.
+The team discussed the importance of aesthetics and user interface, and the potential costs of implementing high-tech materials.
+They also debated whether to include teletext, a feature that is becoming obsolete, and whether to focus on the elderly or younger market.
+The meeting concluded with a list of key requirements for the new remote control: a simple design, few buttons, a docking station or audio signal to prevent loss, and an LCD screen to explain button functions.

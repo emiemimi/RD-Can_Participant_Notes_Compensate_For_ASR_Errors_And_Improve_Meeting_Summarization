@@ -1,0 +1,6 @@
+The meeting focused on designing a new remote control for a television or internet device.
+The team discussed various features, including voice recognition software, a joystick for navigation, and an LCD display for showing information.
+They also considered the potential for a small transmitter to be attached to the TV, allowing the remote to be located when misplaced.
+The team decided to aim for a simple and intuitive design, with a small joystick and a minimal number of buttons.
+They also discussed the idea of incorporating a LED light or a small speaker to help locate the remote.
+The meeting concluded with a clear direction for the design of the new remote control.

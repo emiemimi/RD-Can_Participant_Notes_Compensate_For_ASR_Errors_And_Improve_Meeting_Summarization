@@ -1,0 +1,4 @@
+The meeting focused on designing a new remote control, starting with a conceptual design phase.
+The team discussed various materials, including plastic, rubber, titanium, and wood, and decided to use a flexible rubber material.
+They also explored the use of an LCD screen and a joystick, with a focus on ergonomic design.
+The team considered the importance of aesthetics and functionality, with a goal of creating a

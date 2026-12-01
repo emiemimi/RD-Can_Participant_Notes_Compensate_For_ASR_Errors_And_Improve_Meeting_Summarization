@@ -1,0 +1,8 @@
+The meeting focused on the design and marketing aspects of a universal control project.
+The team discussed the importance of making the project accessible to a wide range of consumers, regardless of age or technical expertise.
+They decided on a universal control that would be video-enabled and powered by a single handset.
+The team also considered the cost of the project, wanting to ensure that it was affordable and didn't reflect the company's budget.
+The design of the control was also a key topic, with the team discussing the need for it to be small, easy to carry, and easy to use.
+They also discussed the use of infrared signals and the importance of conforming to existing communication protocols used by TVs.
+The team identified potential issues with the design, including the need for a way to prevent the control from getting lost or misplaced.
+Overall, the meeting centered on refining the design and marketing strategy to ensure the project's success.

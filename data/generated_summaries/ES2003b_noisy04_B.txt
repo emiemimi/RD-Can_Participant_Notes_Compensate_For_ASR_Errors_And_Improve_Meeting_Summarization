@@ -1,0 +1,8 @@
+The meeting focused on designing a new remote control for TVs and other devices.
+The team discussed various ideas, including voice recognition, a joystick, and a LCD display.
+They also talked about the need for a user-friendly interface and minimizing the number of buttons.
+The design should be able to control multiple devices, but also have the ability to be simple and easy to use.
+The team agreed that a minimalist approach with a joystick to control basic functions and a separate LCD display for navigation would be a good direction.
+They also discussed the feasibility of incorporating a transmitter to locate the remote control.
+The meeting concluded with a rough idea of what the design should look like, but more work is needed to finalize the concept.
+The next stage will focus on implementing the design and addressing technical requirements.

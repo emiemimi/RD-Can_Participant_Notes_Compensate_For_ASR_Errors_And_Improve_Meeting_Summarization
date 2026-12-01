@@ -1,0 +1,7 @@
+The meeting is the kick-off for a new project to design a remote control.
+The team discusses the project's objectives, including making it original, trendy, and user-friendly.
+They also outline the project's financial goals, aiming to sell 4 million units at a price of 25 Euros each, with a production cost of 12.50 Euros.
+The team reviews the expected functionality of the remote control, including browsing channels, changing volume, and teletext, but leaves out fancy features for the initial design.
+They also discuss the importance of user requirements and flexibility in the design.
+The meeting concludes with the assignment of tasks and the next meeting's agenda.
+The team is instructed to work on a general design concept, keeping in mind the project's financial and functional goals.

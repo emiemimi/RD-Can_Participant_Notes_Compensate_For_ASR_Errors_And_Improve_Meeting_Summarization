@@ -1,0 +1,6 @@
+The meeting discusses the design and features of a new remote control.
+The team decides to focus on a scroll wheel as the primary control mechanism, which will allow users to easily navigate through channels and menus.
+The team also discusses the importance of making the product unique and different from existing remotes, with features such as a cradle for charging, a radio transmitter for locating the remote, and backlit buttons.
+The team considers adding features such as programming favorite channels and displaying the channel number on the remote.
+They also discuss the price of the product, with estimates ranging from $35 to $50.
+The team agrees to create a design proposal with a cost estimate attached for the next meeting.

@@ -1,0 +1,7 @@
+The meeting discussed the design and development of a universal remote control that can be used with various devices, including TVs, DVDs, and VCRs.
+The team considered factors such as usability, functionality, and cost.
+They also discussed the importance of making the remote control easy to use for elderly people and those who are not tech-savvy.
+The team looked at the possibility of incorporating speech recognition technology, but decided that it may be too complex and expensive for the current product.
+They also considered adding features such as a backlight, LED lights, and different colors to make the remote control more appealing.
+The team decided to keep the design simple and focus on usability, with the goal of making the remote control easy to use for a wide range of people.
+They also discussed the importance of testing and evaluating the product before releasing it to the market.

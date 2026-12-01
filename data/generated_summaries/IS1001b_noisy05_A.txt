@@ -1,0 +1,3 @@
+The meeting focused on the functional design of a remote control unit, discussing user and technical requirements, as well as user interface design issues.
+The attendees expressed dissatisfaction with the current remote control, citing its ugliness, complexity, and low functionality.
+The decision-making process aimed to address these concerns by creating a more user-friendly and efficient remote control that is easy to find and fits comfortably in the hand. }

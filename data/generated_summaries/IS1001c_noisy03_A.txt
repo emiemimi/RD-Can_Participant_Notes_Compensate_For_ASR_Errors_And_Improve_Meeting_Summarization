@@ -1,0 +1,6 @@
+A conceptual design meeting for a remote control project took place, where an Industrial Designer presented a specification of components, properties, and materials, and a User Interface Designer presented a conceptual specification of the user interface.
+A Marketing expert gave an overview of current trends.
+The team discussed and jointly decided on the design direction, prioritizing a 'fancy' and 'innovative' design that is easy to use.
+The remote control is planned to be shaped like a banana, with a wheel on top and buttons on the side, and will feature a spongy, bouncy material that is easy to hold and use.
+The team also decided to include a continuous light feature and to simplify the user interface to reduce costs.
+The next steps will be to work on the specifications and finalize the design before evaluating the project's success.

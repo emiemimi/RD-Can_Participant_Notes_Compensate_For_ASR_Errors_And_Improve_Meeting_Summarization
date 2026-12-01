@@ -1,0 +1,8 @@
+The meeting discussed the design and features of a universal remote control.
+The team considered various options for the case design, including plastic, rubber, and titanium, with a recommendation for a plastic inner shell with a rubber outer shell for durability and aesthetics.
+The interface options included push buttons, a scroll wheel, and LCD display, with a proposal for a scroll wheel and backlit buttons.
+The team also discussed the cradle and power sources, including battery, hand dynamo, and solar cells.
+Marketing considerations included the need for a unique feature to differentiate the product from others in the market.
+The team decided to focus on the cradle and a robust scroll wheel with favorite channel programming as the unique features.
+The estimated price range for the product was discussed, with a target of $35-$50.
+The next meeting was scheduled for 321, with a design proposal and cost estimate expected from the team.

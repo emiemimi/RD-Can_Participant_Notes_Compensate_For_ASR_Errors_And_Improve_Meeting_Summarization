@@ -1,0 +1,8 @@
+The meeting discussed the design of a new remote control for a company's television product.
+The team decided to aim the product at the 15-35 age group, targeting young professionals with a moderate to high income.
+The functions to be included were decided to be basic controls such as +/- channel and volume, power, and a numerical keypad for channel skipping.
+An extra drawer was proposed to hold additional features that may not be part of the basics.
+The team also discussed the importance of voice recognition technology, but decided not to prioritize it at this stage.
+Instead, they decided to focus on a simple and intuitive user interface, with clear categorization of controls into audio, video, and device categories.
+The team also discussed the power source, with some members suggesting the use of a charging unit, but ultimately decided to stick with batteries.
+The meeting concluded with a plan to finalize the product's design and features within the next seven months.

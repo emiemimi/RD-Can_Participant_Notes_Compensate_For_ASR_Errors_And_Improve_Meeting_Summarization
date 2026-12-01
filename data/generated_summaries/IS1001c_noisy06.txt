@@ -1,0 +1,9 @@
+The meeting discussed the concept design routine for a new remote control.
+The team reviewed the previous meeting's decisions, including a simple interface, a will to change the channel button, and protection of buttons with plastic cover.
+The team also discussed the use of a real sensor, which was deemed expensive, but not necessary for a remote control.
+They decided to use a standard battery and a chip on the print.
+The design of the remote control was also discussed, with a focus on making it look like a banana or a fruit.
+The team decided to use a banana shape with a button on one side and a wheel on top.
+They also decided to use yellow as the color and to have the buttons and wheel symmetrical.
+The team agreed to work together on the design until the next meeting and to evaluate the project afterwards.
+The prototype would be prepared by the industrial designer and the user interface designer working together.

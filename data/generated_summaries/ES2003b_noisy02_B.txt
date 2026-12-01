@@ -1,0 +1,5 @@
+The meeting discussed the design of a new remote control for a television, with a focus on user-centered design and reducing the complexity of the current remote controls.
+The team considered various options, including voice recognition, a joystick, and a LCD screen, and decided to go with a small joystick, LCD, and two function buttons.
+They also discussed the need to locate the remote control and suggested using a beeping light or a small speaker to help with this.
+The team agreed to move forward with the design and to explore the feasibility of integrating a small transmitter and LCD screen.
+The next stage of the project will involve refining the design and defining the user interface.

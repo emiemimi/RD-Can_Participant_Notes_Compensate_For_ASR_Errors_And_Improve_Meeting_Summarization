@@ -1,0 +1,6 @@
+A functional design meeting discussed the remote control for a macro facility interacting with TV.
+The team considered a user-focused approach, eliminating unnecessary buttons, and incorporating voice recognition software.
+They also discussed the use of a joystick, LCD, and minimal number of buttons for easy navigation.
+The goal is to create a unique and user-friendly remote control that addresses issues such as lost remotes and complicated interfaces.
+Potential features include a small transmitter to locate the remote, a beacon to alert users, and a design that incorporates a minimalist approach with the joystick.
+The team agreed to keep the design open to various possibilities and feasibility studies to ensure a successful product.

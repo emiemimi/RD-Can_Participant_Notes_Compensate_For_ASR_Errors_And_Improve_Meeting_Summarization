@@ -1,0 +1,9 @@
+The team has discussed the functional design of the product, focusing on user requirements, technical functions, and working design.
+They have agreed to target the 15-35 age group, prioritizing simplicity and ease of use.
+The remote control will have basic functions such as on/off, channel and volume control, and skip to certain channels.
+The team has considered incorporating speech recognition, but this will depend on the development of more advanced technology.
+The working design has been outlined, including the use of modular components and the importance of transmission between the remote control and TV.
+The team has also discussed the need for the remote control to be easy to use and visually appealing.
+The next steps will involve industrial design, user interface design, and trend watching.
+The team has agreed to use a categorization system to organize features into audio, video, and device categories.
+Finally, the team has discussed the importance of ergonomics and aesthetics in the design of the remote control.

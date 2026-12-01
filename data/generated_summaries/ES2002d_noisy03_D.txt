@@ -1,0 +1,6 @@
+The meeting discussed the remote control design, finalizing the interface and making adjustments to bring it within budget.
+A snowman-shaped remote control with a single large LCD screen was proposed, with rubber buttons and a kinetic bar.
+The design was reviewed and some changes were made, including removing the need for torque back and simplifying the user interface.
+The team discussed the product's features, including the LCD screen, volume control, and advanced functions.
+They also reviewed the budget and made some adjustments to bring it within the allotted amount.
+The meeting concluded with a review of the design and a plan to finalize the prototype.

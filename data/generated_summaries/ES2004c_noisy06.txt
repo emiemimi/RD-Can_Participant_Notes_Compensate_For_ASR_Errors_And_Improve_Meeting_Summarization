@@ -1,0 +1,10 @@
+The meeting discussed the design of a new remote control, considering properties, materials, user interface, and trend-watching.
+The team decided to leave out voice recognition and have a different shape from the normal remote controls.
+The market focus is on young business, with a trend towards fancy look and feel, technologically innovative, and easy to use.
+The team also discussed battery options, including rechargeable batteries, kinetic charging, and solar charging.
+The kinetic charging method, which uses a small watch battery, seems to be the preferred option due to its convenience and minimal maintenance.
+The team also explored the use of a printed circuit board (PCB) for the remote control, which would allow for a more compact design and reduced costs.
+Additionally, the team considered the use of a graphic user interface (GUI) for the remote control, which would provide a more intuitive and user-friendly experience.
+The final design will have an LCD display on the top and rubberized buttons on the bottom.
+The body will be made of plastic with a rubberized cover for a spongy feel.
+The design will also feature a vegetable and fruit collage theme, but will not be too tacky or over-the-top.

@@ -1,0 +1,6 @@
+The meeting discussed the design and development of a universal control device for TVs and other appliances.
+The team explored various design options, including a device that uses infrared signals and can be powered by batteries.
+They also considered the importance of making the device accessible to a wide range of consumers, regardless of age or ability.
+The team looked at various design concepts and discussed the need for a user-friendly interface and a low cost for production.
+The device is intended to be a versatile and efficient solution for controlling multiple appliances, and the team is working to ensure that it meets the needs of both consumers and the company's image.
+The meeting was focused on discussing the design and development of the project, with an emphasis on external design issues and marketing aims. }

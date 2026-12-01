@@ -1,0 +1,5 @@
+The meeting discussed designing a new remote control with a small joystick for TV and other device control.
+The team considered a minimalist approach, using the joystick to control basic functions and a mobile app for more complex tasks.
+They also explored the idea of incorporating voice recognition, LED lights, and a small speaker for locating the remote.
+The team aimed to make the design unique and incorporate user feedback, but had concerns about the cost and complexity of the features.
+The meeting concluded with a plan to move forward with a more control-focused design, incorporating a small joystick and a minimalist user interface.

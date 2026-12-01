@@ -1,0 +1,6 @@
+The meeting discusses a new remote control project, aiming to design an original, trendy, and user-friendly device.
+The team explores the importance of understanding user requirements and the need to balance functionality with affordability, targeting a 25-euro price point.
+Key features to be considered include an on/off button, volume control, channel switching, and internet connectivity.
+The team decides to focus on the basic functions and leave additional features for future development.
+They establish a plan for the next meeting and assign tasks for the technical function design phase.
+Throughout the meeting, the team uses a wide board to brainstorm and sketch ideas, including a drawing of a shark and a cat.

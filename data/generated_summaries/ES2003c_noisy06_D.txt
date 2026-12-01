@@ -1,0 +1,4 @@
+ The meeting discussed the design and development of a new remote control, focusing on materials, shapes, and user interface.
+The team considered using plastic, rubber, titanium, or wood for the construction, with a preference for a single curved design to accommodate both left- and right-handed users.
+They also discussed the use of an LCD, joystick, and buttons, with a focus on minimizing the number of buttons and creating an intuitive interface.
+The team acknowledged the importance of aesthetics, considering fashion trends and the need for the remote to look

@@ -1,0 +1,6 @@
+The meeting was a functional design meeting where attendees discussed the user requirements, technical requirements, and user interface design issues for a remote control.
+The users expressed frustration with current remote controls, finding them ugly, complex, and with too many unnecessary buttons.
+They emphasized the need for a remote control that is easy to use, simple, and easy to find when lost.
+The attendees took decisions to address these issues, including: simplifying the remote control design, reducing the number of buttons, and making it easy to find and use.
+The remote control will also have features such as a backlight, a wheel for incremental channel navigation, and possibly speech recognition.
+The team will work on defining the characteristics of the remote control, including the buttons and functions, and will continue the discussion in the next meeting.

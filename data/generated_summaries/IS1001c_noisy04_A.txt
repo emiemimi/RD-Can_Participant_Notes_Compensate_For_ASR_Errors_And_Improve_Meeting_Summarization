@@ -1,0 +1,6 @@
+The meeting focused on the remote control project's design and functionality.
+The industrial designer presented a conceptual specification of components, properties, and materials, while the user interface designer presented a conceptual specification of the user interface.
+The marketing expert provided an overview of current trends, highlighting the importance of a remote control that is both fancy and easy to use.
+The team discussed and decided on several key aspects of the design, including the use of a spongy banana-shaped case, a wheel for easy navigation, and a simple interface with a focus on innovation.
+The team also discussed the use of a real sensor versus a push button, with the decision to use a push button to save costs.
+The team decided to use an external battery and a chip on the frame, and to focus on making the product both innovative and user-friendly.

@@ -1,0 +1,6 @@
+The meeting discussed the final design of a remote control, with a focus on making it user-friendly for older people.
+The team presented a prototype with a scroll-wheel, which was met with some skepticism.
+They decided to leave out some features to keep costs within the budget of €12.50.
+The design was evaluated using a set of criteria, and it scored around 84%.
+The team also discussed the project process, identifying areas for improvement.
+The meeting concluded with a discussion on marketing strategies for the product, including targeting a younger audience and using adjustable front covers.

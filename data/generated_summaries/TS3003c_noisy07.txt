@@ -1,0 +1,7 @@
+The meeting discusses the design of a remote control for elderly people, with a focus on ease of use and accessibility.
+The attendees agree to use a simple battery as the energy source, rather than kinetic energy, and to include a LCD screen to display extra information.
+They also decide to use a wood-like color for the remote control, but to keep the price affordable by making the wood part of a changeable case cover.
+The design should allow the remote control to stand up or lay down, and the interface should be easy to use with minimal strain.
+The attendees discuss various design options, including a single curve and double curve shape, and decide to start with a single curve.
+They also consider the placement of buttons and the display, and decide to put the screen on top of the remote control.
+The voice recognition feature is dropped due to concerns about cost and ease of use.

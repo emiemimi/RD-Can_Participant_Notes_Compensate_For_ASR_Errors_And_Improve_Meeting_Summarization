@@ -1,0 +1,6 @@
+The meeting discusses the development of a universal control device for TVs, aiming to make it accessible to a wide range of consumers.
+The team discusses the design and functionality of the device, including the use of infrared signals and batteries.
+They also touch on the importance of making the product look and feel premium, despite budget constraints.
+The design team presents their working design, which includes a compact and user-friendly interface, as well as a low-cost circuit board.
+The team expresses concerns about the size and power consumption of the device, and the need for a secure and durable design.
+The meeting concludes with a plan to further discuss and refine the design.

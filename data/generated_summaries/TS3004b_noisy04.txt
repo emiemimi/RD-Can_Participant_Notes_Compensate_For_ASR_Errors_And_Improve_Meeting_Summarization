@@ -1,0 +1,6 @@
+The meeting discusses the design of a universal remote control.
+The team considers using a simple design with basic functions, such as numbers and buttons, to make it easy to use for older people.
+They also discuss the use of speech recognition, which might be too complicated for the target audience.
+The team wants to make the remote control unique and stand out from existing products, with a focus on usability and simplicity.
+They also consider adding features such as a light indicator and Bluetooth integration.
+However, they are unsure about the feasibility of some of these features, and the team needs to make some decisions about what to include in the final product.

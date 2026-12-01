@@ -1,0 +1,5 @@
+The meeting introduced the team members to one another and discussed preliminary design ideas for a new remote control.
+The team considered various design aspects, including user interface, functionality, and price.
+They explored the possibility of a remote control with touch screen or macro facilities, and identified potential market niches for a remote control that could control multiple units in a simple fashion.
+The team also discussed the idea of a remote control with a joystick or control pad, and the importance of ergonomics and aesthetics in the design.
+The meeting concluded with a plan to write up the discussed ideas and send them to the team for further development.

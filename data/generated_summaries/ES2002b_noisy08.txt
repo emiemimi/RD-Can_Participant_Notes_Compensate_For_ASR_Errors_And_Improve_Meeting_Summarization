@@ -1,0 +1,6 @@
+The meeting discussed the design of a new remote control for a TV.
+The team decided to aim the product at the 15-35 year old demographic, who are tech-savvy and willing to spend money on high-end electronics.
+They prioritized simplicity and ease of use, with the goal of creating a product that is easy to use and visually appealing.
+The team also discussed the inclusion of voice recognition technology, but decided to focus on basic functions such as volume control and channel change before exploring more advanced features.
+They also considered categorizing controls into three buckets: audio, video, and device-specific functions.
+The team agreed to finalize the product's design and features in the next seven months, with a focus on creating a user-friendly and visually appealing product.

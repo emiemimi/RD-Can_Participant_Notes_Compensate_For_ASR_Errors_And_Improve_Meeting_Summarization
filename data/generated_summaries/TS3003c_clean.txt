@@ -1,0 +1,5 @@
+The meeting discusses the conceptual design of a remote control for elderly people, focusing on design, functionality, and user-friendliness.
+Key points include: the importance of a simple, easy-to-use design; the need for a docking station to encourage users to keep the remote control in one place; the potential use of voice recognition and kinetic energy; and the consideration of cost and production price.
+The team agrees to design a remote control with a single curved case, which will allow for an angled screen and make it easier for users to hold and use.
+They also discuss the importance of the user interface and the need to ensure that the design is consistent with the company's corporate image.
+The next meeting will focus on the look-and-feel design and the user interface.

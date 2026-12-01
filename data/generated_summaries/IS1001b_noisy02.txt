@@ -1,0 +1,7 @@
+The meeting discusses the design of a remote control for a new project.
+The team wants to create a simple and easy-to-use remote control that addresses the main frustrations of users, such as losing the remote control, difficulty in using it, and complex design.
+They also consider the integration of speech recognition and the importance of aesthetics.
+The team decides to focus on a TV remote control, rather than a generic remote control for multiple devices, due to time and cost constraints.
+They also discuss the possibility of incorporating a wheel for incremental navigation and a bow-shaped button for navigation.
+The team agrees to keep the design simple, with a focus on channel and volume control, and to use a minimal number of buttons.
+They also discuss the possibility of incorporating speech recognition, but decide to delay it due to time constraints.

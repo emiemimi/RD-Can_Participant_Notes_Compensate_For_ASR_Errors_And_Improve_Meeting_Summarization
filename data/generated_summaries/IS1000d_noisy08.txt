@@ -1,0 +1,5 @@
+The meeting discusses the design of a new electronic device, specifically a handheld remote control, with a focus on budget and functionality.
+Two designs are presented, one within the budget of €12.50 and the other outside of it.
+The team evaluates the designs, considering factors such as innovation, user experience, and market appeal.
+They discuss the inclusion of features such as speech recognition, LCD display, and battery life, and weigh the trade-offs between cost and functionality.
+Ultimately, they decide to revert to the original design, which is within budget, and consider revising it to include additional features.

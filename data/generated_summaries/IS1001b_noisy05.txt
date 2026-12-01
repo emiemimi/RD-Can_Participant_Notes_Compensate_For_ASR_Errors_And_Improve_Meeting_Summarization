@@ -1,0 +1,4 @@
+The meeting is a functional design meeting where the agenda is to be presented, notes are to be taken, and new project requirements from the management board are to be discussed.
+Each team member is expected to leave a presentation on their assigned task, which is based on the requirements specification, technical function design, and working design.
+The team will then decide on the remote control unit functions and assign tasks for the next part of the meeting.
+The meeting is interrupted by repeated requests to stop the presentation, which is eventually halted.

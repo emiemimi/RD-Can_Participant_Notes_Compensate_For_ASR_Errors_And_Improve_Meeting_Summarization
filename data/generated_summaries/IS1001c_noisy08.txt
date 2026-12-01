@@ -1,0 +1,7 @@
+The meeting focused on the concept design of a remote control.
+The team discussed the use of a real sensor, which is expensive, and considered combining it with a push protein instead.
+They also talked about the design of the box, with some members suggesting a banana or food-like shape.
+The team agreed to use a wheel on top of the remote control and to have buttons on the side.
+They also decided to use a banana-shaped remote control with a button on the front and a wheel on top, in a yellow color.
+The team will work together to finalize the design and create a prototype, with the user interface designer and industrial designer collaborating.
+The meeting concluded with a plan to finalize the design and create a prototype for the next meeting.

@@ -1,0 +1,8 @@
+The meeting discussed the design and features of a new remote control device.
+The team considered various options for the battery, including rechargeable batteries and kinetic charging.
+They also discussed the design of the edge components, materials, and user interface.
+The marketing department provided feedback on market trends, stating that people want a fancy look and feel, technological innovation, and ease of use.
+The team decided to incorporate a GUI interface, with icons or touchpad, and to use a combination of buttons and a pointing device.
+They also decided to cut corporate voice recognition and use standard buttons for volume and channel control.
+The final design decisions included a plastic body, LCD display on the top side of the flip top, and rubberized buttons on the bottom side.
+The team also discussed the issue of locating a lost remote control, and considered using a whistle or a bell.

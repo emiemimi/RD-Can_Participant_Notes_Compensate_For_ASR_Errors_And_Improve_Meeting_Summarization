@@ -1,0 +1,5 @@
+The meeting discussed the design of a new remote control for a television, with a focus on simplicity and ease of use.
+The team identified their target market as young professionals aged 15-35, who are familiar with computers and mobile phones.
+The remote control will have basic functions such as volume and channel control, with the possibility of including advanced features like speech recognition and voice commands.
+The team also discussed the user interface, considering a modular design with three categories of controls: audio, video, and device.
+The meeting concluded with a decision to finalize the design and product specifications before the next meeting.

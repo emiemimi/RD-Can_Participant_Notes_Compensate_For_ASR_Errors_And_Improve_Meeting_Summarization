@@ -1,0 +1,8 @@
+The meeting focused on the design of a new remote control for a lock system.
+The team discussed the use of a joystick, LCD, and buttons for navigation, as well as the materials to be used, such as plastic, rubber, or titanium.
+They also explored the idea of using a spongy material for the remote's design.
+The team considered various battery options, including conventional batteries, kinetic batteries, and hand dynamo batteries.
+The discussion also touched on user interface design, including the layout of buttons and the incorporation of an LCD.
+The team agreed to use a double curved design and flexible materials.
+They also decided to incorporate a USB interface for connecting to a PC.
+The meeting concluded with a plan for the next steps in the design process.

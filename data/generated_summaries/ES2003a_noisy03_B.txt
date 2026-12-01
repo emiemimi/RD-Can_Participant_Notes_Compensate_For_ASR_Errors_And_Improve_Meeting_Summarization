@@ -1,0 +1,5 @@
+The meeting involved an introduction to the team and a review of the agenda for a training project.
+The main topic of discussion was the design of a remote control, with a focus on incorporating a macro design to increase flexibility.
+The team discussed the inclusion of a joystick and additional gaming functionality via the TV.
+However, it was noted that not enough time was allocated for brainstorming initial design concepts, which may impact the team's progress in future meetings.
+The meeting also saw a brief moment of informal discussion about personal experiences and preferences, including a preference for a remote control design that is both big and strong.

@@ -1,0 +1,6 @@
+A functional design meeting for a new remote control was held, where various ideas and findings were presented.
+The team discussed the need for a user-focused design, considering the complexity of existing remotes and the importance of minimizing buttons and functions.
+The idea of incorporating a joystick and LCD display was proposed, allowing for more control and functionality.
+The team also discussed the possibility of using voice recognition technology and the potential benefits and drawbacks of this feature.
+Tasks were assigned to each team member to work on for the next meeting, including researching user interface design, exploring the feasibility of a small joystick, and considering the integration of a transmitter to locate the remote control.
+The team aims to create a unique and innovative remote control design that addresses user needs and preferences.

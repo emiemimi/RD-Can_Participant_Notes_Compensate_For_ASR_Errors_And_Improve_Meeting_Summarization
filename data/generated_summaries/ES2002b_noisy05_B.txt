@@ -1,0 +1,8 @@
+The meeting discussed the functional design of a product, specifically a remote control, with the goal of finalizing its design and features.
+The team decided to target the 15-35 age group, who are young professionals and gadget enthusiasts.
+They also decided to include basic functions such as channel and volume control, as well as optional features like voice recognition.
+The team considered the user interface and how to make it easy to use, with the goal of making the product appealing and accessible to their target market.
+They also discussed the technical aspects of the product, including power source, user interface, and transmission methods.
+The team agreed to categorize the controls into three simple categories: audio, video, and device controls.
+They also decided to restrict themselves to using traditional technologies and not get too caught up in the latest advancements.
+The meeting concluded with a clear understanding of the product's design and features, and a plan for the next steps in the development process.

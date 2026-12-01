@@ -1,0 +1,11 @@
+The meeting discussed the design and functionality of a new remote control.
+The group agreed on a minimalistic design with a small joystick, LCD, and several buttons for navigation.
+The remote control would also feature a novel concept of locating the remote control via a small transmitter.
+The group considered various materials for the remote control, including plastic, rubber, and titanium.
+They also discussed the use of conventional batteries, solar cells, and kinetic energy harvesting.
+The interface concept was based on human hand anatomy, with the joystick and buttons placed in ergonomic positions.
+The group considered the use of rubber for the remote control, which would be spongy and easy to grip.
+They also discussed the idea of making the remote control look like fruit or vegetables, but ultimately decided to steer away from this idea.
+The group agreed on a double-curved design, with a flexible rubber outer layer and an inner frame for support.
+They also discussed the use of a USB interface for programming the remote control and the use of flash memory for storing menu settings.
+The next meeting would focus on detailed design and product evaluation.
