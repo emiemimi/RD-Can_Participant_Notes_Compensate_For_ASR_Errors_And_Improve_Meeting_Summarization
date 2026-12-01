@@ -4,3 +4,5 @@ nltk
 datasets
 werpy
 ollama
+rouge-score
+bert-score
