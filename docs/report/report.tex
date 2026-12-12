@@ -69,23 +69,25 @@ TACL-submission anonymization requirements)}
 
 \section{Introduction}
 \label{sec:introduction}
-% TODO: check if changes needed
+
 As it has become common in professional, academic and personal settings to record meetings, it seems it is now also common practice to use the recordings to generate a summary to be shared with colleagues that could not attend or students studying for an exam, for example.
 However, not all summaries are the same.
 Their quality can vary depending on the quality of the audio and its transcription.
 Sometimes, an automatic speech recognition (ASR) error can propagate downstream and create false claims and hallucinations in an abstractive summary.
 Meeting notes usually contain salient information which could be useful for summarization quality, in particular for ASR error-prone transcriptions.
 
+For this project we investigate:
+
 \textit{Can participant notes compensate for ASR errors and improve meeting summarization?}
 
-We expect a significant quality improvement on abstractive transcription-based meeting summarization when adding a participant's notes to the transcription input, especially in the case of a "noisy" ASR-error prone transcription.
-
-This project aims to simulate a real-life setting where both the audio recording quality and the computing resources are not excellent.
+We aim to simulate a real-life setting where both the audio recording quality and the computing resources are not excellent.
 The results should be reproducible to any individual who wishes to automate and facilitate their personal, professional or academic activities surrounding meetings.
+
+In this paper we start by acknowledging previous related research, present our methodology and our results before discussing them.
 
 \section{Related Work}
 \label{sec:related_work}
-% TODO: check if changes needed
+
 Speech summarization is a large field at the intersection of several research areas.
 
 Although there have been many studies on the topic of meeting summarization in particular, none yet have looked into adding participants notes to the input for the summarizer, and multi-source speech summarization remains a research gap \cite{retkowski-etal-2025-survey}.
@@ -123,16 +125,12 @@ With multiple speakers, long non-vocal periods, discourse markers and disfluent 
 \newcite{Koenecke_2024} show that hallucinations are more frequent in aphasia segments, and that longer non-vocal periods are associated with greater risk.
 \newcite{goldwater-etal-2008-words} find that ASR errors are more likely for turn-initial words, discourse markers, or words before disfluent interruptions.
 
-\section{Methodology}
-\label{sec:methodology}
-% TODO
-TODO
+%TODO add citation of NUTSHELL paper and another one, about the fact that they used a LLAMA model for summary generation from whisper generated transcriptions, and evaluated same metrics
 
-\subsection{Data}
-\label{subsec:data}
-% TODO: check if changes needed
+\section{Data}
+\label{sec:data}
 
-We will be using data from the AMI Corpus\footnote{The corpus is under the license CC BY 4.0 and downloadable at https://groups.inf.ed.ac.uk/ami/download/}.
+We use the AMI Corpus\footnote{The corpus is under the license CC BY 4.0 and downloadable at https://groups.inf.ed.ac.uk/ami/download/}.
 In 2006 the European-funded AMI project proposed a multimodal corpus containing 100 hours of meeting recordings and their corresponding annotations.
 The meetings were recorded in English but most participants are non-native speakers, and they were recorded in different rooms with different acoustic properties, as well as with different microphones (ranging from close-talking to far-field).
 A third of the data captures completely normal uncontrolled conversations, and the rest of the meeting are scenario-based, where the participants play different roles.
@@ -141,76 +139,96 @@ We choose this corpus because it contains both varied audio signals and extensiv
 This allows the project to focus on the research question without needing to spend a lot of time gathering and/or annotating data.
 It also allows for easy comparison, both in terms of methods and results.
 
-We will use signals that captured the voices of all participants at once.
-Room microphones tend to produce audio that is not of the best quality, and which contains a lot of background noise.
-%This is the exact ideal setting for this project.
+The corpus includes many different types of annotations, including word-level transcriptions per speaker, abstractive summaries and participant summaries.
+We select only meetings that have a corresponding abstractive summary, that is 35 meetings.
 
-The corpus includes many different types of annotations, but we will use transcriptions, abstractive summaries, which are reported to have been manually produced \cite{retkowski-etal-2025-survey} and participant summaries.
+We use audio signals that captured the voices of all participants at once.
+Room microphones tend to produce audio that is not of the best quality, and which contains a lot of background noise.
+This is the exact ideal setting for this project.
+We use the "Array01" audio files, which all have 8 recordings per meeting.
+That gives us more datapoints per meeting, which allows for a more precise investigation.
+The recordings are 33 minutes long on average.
+
+To save time on pre-processing, we actually use the meeting transcriptions already computed by the Laboratory of Language Technology at Tallinn University of Technology and made available in a Hugging Face dataset \footnote{https://huggingface.co/datasets/TalTechNLP/AMIsum}.
+We name this our \texttt{clean} dataset.
+
+From the corpus annotations, we use the participant summaries and the abstractive summaries, the latter which are reported to have been manually produced \cite{retkowski-etal-2025-survey}.
 Both sets of summaries are structured in four sections: abstract, actions, decisions, problems.
 
-The participant summaries were written by each participant separately and based on simple short instructions.
+The participant summaries were written by each participant separately, based on simple short instructions, for 18 of the meetings.
+For those meetings the number of participants ranges from 1 to 4.
 A brief manual inspection of the abstract section of a few files showed that they are generally short and "noisy" (some contain the instruction sentence the participants were provided, others include opinions on the meeting).
-We use the abstract section of the participant summaries as notes.
+% TODO add example of noisy participant summary abstract
+There are a total of 54 participants summaries.
+We use those as meeting notes, and do not remove any noise in the participant summaries.
+We consider such "organic" notes very representative of an average person's note-taking skills in real life.
 
-\subsection{Experiments}
-\label{subsec:experiments}
-% TODO: check if changes needed
+We parse the abstractive summaries and participant summaries to extract only the text from the abstract sections.
+Those are our \texttt{gold}\footnote{We note that this dataset does not stand as a proper gold standard, since summarization evaluation can be subjective and depends on many criteria, and only use this word for simplicity of understanding.} and \texttt{notes} datasets respectively.
 
-We will use OpenAI's Whisper\footnote{https://github.com/openai/whisper} \texttt{--tiny} model to generate transcriptions\footnote{Whisper tiny was already very briefly ran on one audio file to verify that the transcriptions are indeed noisy.}, our "noisy" dataset, compared to the "clean" transcriptions from the corpus.
-As a pre-analysis, we will compute the WER between the noisy subset and the clean subset.
+We use OpenAI's Whisper\footnote{https://github.com/openai/whisper} \texttt{--tiny} model to generate a transcription\footnote{Whisper tiny was already very briefly ran on one audio file to verify that the transcriptions are indeed noisy.} from each of the 280 audio files.
+This represents our \texttt{noisy} dataset.
+
+In total, we have 280 audio files, 35 abstractive summaries, 35 transcriptions, and 54 participant summaries.
+
+\section{Pre-analysis}
+\label{sec:preanalysis}
+
+In order to verify that our research is at all feasible with our collected data, we compare our \texttt{clean} and \texttt{noisy} transcriptions by calculating their word error rate (WER).
 We expect the Whisper-generated transcriptions to be significantly noisy.
+%TODO
 
-Both abstractive summaries and participant summaries will be parsed to keep only the text in the abstract sections.
-We do not remove any noise in the participant summaries, .
-The impact of the "quality" of the notes on summarization is not part of this project, as it would require linguistic analysis skills that the one-person team for this project lacks, though we acknowledge it would also be a very interesting approach.
-Furthermore, we consider such "organic" notes very representative of an average person's note-taking skills in real life.
-We respectively name the resulting subsets "gold" and "notes", though we note that the "gold" subset does not stand as a proper gold standard, since summarization evaluation can be subjective and depends on many criteria.
+\section{Experiments}
+\label{sec:experiments}
 
-We will look at the length of each meeting's clean transcription, as well as the maximum length of its corresponding notes.
-That statistic will influence the choice of model to use for generating summaries.
-Additionally, we will avoid any model proven to have been trained and/or fine-tuned on the AMI corpus.
-Another important criteria for choosing the summarization tool will be that it is available without charge.
+To tackle our research question, we conduct several experiments.
+We use an LLM to generate summaries and compare each summary to its counterpart in our \texttt{gold} dataset.
 
-We will design a fixed short prompt that will clearly label what part of the input corresponds to the transcript or the notes.
-Depending on the parameters available for the chosen model, the prompt may also includes short instructions on the length of the output.
+For our summarization model, we use \texttt{llama3.1:8b-instruct-q4\_K\_M}, and run it locally \footnote{We download it from the Ollama platform at https://ollama.com/library/llama3.1:8b-instruct-q4\_K\_M}.
+Each summary is generated in a separate call to the model, using the model's default parameters.
+We design a fixed short prompt that clearly labels what part of the input corresponds to the transcript or the notes.
 
-We will conduct several experiments.
-Firstly, we will generate summaries on each meeting's clean transcription, and on each meeting's noisy transcription.
-This will allow us to quantify the impact of ASR errors on summarization.
-The performance of the summarizer on the clean subset will be a reference point to compare to in the next experiments.
+\texttt{SYSTEM PROMPT:} \textit{"User will provide a meeting transcription, maybe also meetings notes.
+Answer only with an abstract summary based on the provided input.
+The summary must not be shorter than 3 sentences, nor longer than 13 sentences."}
 
-Secondly, we will use the notes subset as additional input for the summarizer, once again for both clean and noisy subsets.
-We will test the addition of only one participant's notes, so we will get several generated summaries for each meeting, in both subsets.
+\texttt{USER PROMPT:} \textit{"TRANSCRIPT: \{transcription\}}
+\textit{"MEETING NOTES: \{notes\}"}
 
-Analysing the difference in performance between summaries generated on clean only and summaries generated on clean plus notes will show the impact of the addition of meeting notes on summarization.
-Finally, the difference between summaries generated on noisy only and summaries generated on noisy plus notes will show if the potential gain in performance in the previous experiment also applies to noisy transcriptions, and if meeting notes can compensate for the loss of performance caused by ASR errors.
+We evaluate the quality of each generated summary by computing its \texttt{ROUGE-1}, \texttt{ROUGE-2}, \texttt{ROUGE-L} and \texttt{BERTScore}, and testing the significance of our results.
 
-The analysis will be done by computing ROUGE, BERT and/or BART scores, as seen in the related literature.
-Further reading is required to select a couple specific ROUGE metrics that are relevant to this project.
-We do not include qualitative error analysis nor more complex evaluation methods in the scope of this project, as time will unfortunately not allow it.
+For our first experiment, we generate summaries on each meeting's \texttt{clean} transcription, and on each meeting's \texttt{noisy} transcription.
+We do not provide notes as additional input yet.
+This allows us to quantify the impact of ASR errors on summarization.
+For each of the 35 meetings, we get 1 summary from the \texttt{clean} dataset, and \texttt{8} summaries from the \texttt{noisy} dataset.
+In total, we have 35 \texttt{clean-only} summaries and 280 \texttt{noisy-only} summaries.
+We use the performance of the summarization model on the \texttt{clean} subset as a reference point to compare to in the following experiment.
 
-We expect a very high summarizing performance on the clean subset, and that potentially "low" ROUGE scores (compared to similar studies) would mostly be due to the choice of model, parameters and prompt.
-We theorize that the addition of meeting notes on clean transcriptions will not be impactful, as clean-only generated summaries will already have caught all the salient information.
-In contrast, we expect poor performance on the noisy subset alone, and expect a significant high improvement when adding notes.
+For our second experiment, we use the \texttt{notes} dataset as additional input for the summarization model, once again using both \texttt{clean} and \texttt{noisy} datasets.
+We test the addition of only one participant's \texttt{notes} at a time.
+For each of the 18 meetings that have participant's \texttt{notes}, we get up to 4 summaries using the \texttt{clean} dataset, and up to 4 times 8 summaries using the \texttt{noisy} dataset.
+In total, we have 47 \texttt{clean+notes} summaries and 376 \texttt{noisy+notes} summaries.
+
+We look at the difference in performance between \textt{clean-only} and \texttt{clean+notes}, and between \textt{noisy-only} and \texttt{noisy+notes} separately.
+This allows us to analyse the impact of the addition of meeting notes on summarization, as well as to show if that impact also applies in "noisy" conditions, and if meeting notes can compensate for ASR errors.
+
+We expect a very high summarizing performance on the \texttt{clean} dataset, and that potentially low ROUGE scores (compared to similar studies) would mostly be due to the choice of model, parameters and prompt.
+We theorize that the addition of \texttt{notes} on \texttt{clean} transcriptions will not be impactful, as \texttt{clean-only} generated summaries will already have caught all the salient information.
+In contrast, we expect poor performance on the \texttt{noisy} dataset alone, and expect a significant high improvement when adding \texttt{notes}.
 
 \section{Results}
 \label{sec:results}
 % TODO
 TODO
 
-\subsection{Exp1}
-\label{subsec:exp1_results}
-% TODO
+\subsection{ASR error propagation}
+\label{subsec:exp1_asr_error_propagation}
+%TODO
 TODO
 
-\subsection{Exp2a}
-\label{subsec:exp2a_results}
-% TODO
-TODO
-
-\subsection{Exp2b}
-\label{subsec:exp2b_results}
-% TODO
+\subsection{Addition of meeting notes}
+\label{subsec:exp2_notes_impact}
+%TODO
 TODO
 
 \section{Discussion}
@@ -223,21 +241,14 @@ TODO
 % TODO
 TODO
 
-\bibliography{report}
-\bibliographystyle{acl_natbib}
-
-\onecolumn
-
-\appendix
+\section{Future Work}
+\label{sec:future_work}
+% TODO
+The impact of the "quality" of the notes on summarization is not part of the scope of this project and is left for future work.
 
 \section{Limitations}
 \label{sec:limitations}
 % TODO
-TODO
-
-\section{Detailed Results}
-\label{sec:detailed_results}
-% TODO: add all excel tables?
 TODO
 
 \section{Ethical Considerations}
@@ -248,6 +259,18 @@ TODO
 \section{AI usage}
 \label{sec:ai_usage}
 % TODO
+TODO
+
+\bibliography{report}
+\bibliographystyle{acl_natbib}
+
+\onecolumn
+
+\appendix
+
+\section{Detailed Results}
+\label{sec:detailed_results}
+% TODO: add all excel tables?
 TODO
 
 \end{document}
