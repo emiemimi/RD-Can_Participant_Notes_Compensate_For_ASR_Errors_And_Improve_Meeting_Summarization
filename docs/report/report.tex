@@ -85,6 +85,8 @@ The results should be reproducible to any individual who wishes to automate and 
 
 In this paper we start by acknowledging previous related research, present our methodology and our results before discussing them.
 
+All scripts, data, and reproduction instructions are available in our \href{https://github.com/emiemimi/RD-Can_Participant_Notes_Compensate_For_ASR_Errors_And_Improve_Meeting_Summarization}{public GitHub repository}.
+
 \section{Related Work}
 \label{sec:related_work}
 
@@ -145,7 +147,7 @@ We select only meetings that have a corresponding abstractive summary, that is 3
 We use audio signals that captured the voices of all participants at once.
 Room microphones tend to produce audio that is not of the best quality, and which contains a lot of background noise.
 This is the exact ideal setting for this project.
-We use the "Array01" audio files, which all have 8 recordings per meeting.
+We use the ``Array01'' audio files, which all have 8 recordings per meeting.
 That gives us more datapoints per meeting, which allows for a more precise investigation.
 The recordings are 33 minutes long on average.
 
@@ -169,33 +171,61 @@ Those are our \texttt{gold}\footnote{We note that this dataset does not stand as
 We use OpenAI's Whisper\footnote{https://github.com/openai/whisper} \texttt{--tiny} model to generate a transcription\footnote{Whisper tiny was already very briefly ran on one audio file to verify that the transcriptions are indeed noisy.} from each of the 280 audio files.
 This represents our \texttt{noisy} dataset.
 
-In total, we have 280 audio files, 35 abstractive summaries, 35 transcriptions, and 54 participant summaries.
+In total, we use 280 audio files, 35 abstractive summaries, 35 transcriptions, and 54 participant summaries from the AMI corpus.
+From that we get 35 \texttt{clean} transcriptions, 280 \texttt{noisy} transcriptions, and 47 non-empty \texttt{notes}\footnote{The seven empty participant summaries are not used at all.}.
 
-\section{Pre-analysis}
-\label{sec:preanalysis}
+\section{Methodology}
+\label{sec:methodology}
 
-In order to verify that our research is at all feasible with our collected data, we compare our \texttt{clean} and \texttt{noisy} transcriptions by calculating their word error rate (WER).
+\subsection{Pre-analysis}
+\label{subsec:preanalysis}
+
+In order to verify that our research is at all feasible with our collected data, we calculate the word error rate (WER) for each \texttt{noisy} transcription against its corresponding \texttt{clean} transcription.
 We expect the Whisper-generated transcriptions to be significantly noisy.
-%TODO
 
-\section{Experiments}
-\label{sec:experiments}
+We use the Python library \texttt{werpy} and write the values to a .csv file. %TODO add link to werpy lib doc?
+
+The total average per meeting WER across the 280 recordings is $51.09\%$, ranging from $32.46\%$ to $81.11\%$\footnote{The average per meeting WER values are shared in the appendix. See table \ref{tab:average_wer}}.
+The errors are mainly deletions ($53.55\%$) and substitutions ($39.04\%$).
+The \texttt{noisy} transcriptions have a lot of repeated words like ``uh'' and ``um'', and frequently substitute words like ``a'' and ``we'' into ``the'' and ``you'' respectively.
+
+That noisiness can be explained by the choice of model (Whisper \texttt{--tiny}), and fits our simulated situation well.
+Although this does not show if salient meeting information has been lost, it indicates there is indeed substantial noise, and potential for ASR errors impacting the quality of meeting summarization.
+This is grounds for conducting our research.
+
+\subsection{Experiments}
+\label{subsec:experiments}
 
 To tackle our research question, we conduct several experiments.
 We use an LLM to generate summaries and compare each summary to its counterpart in our \texttt{gold} dataset.
 
 For our summarization model, we use \texttt{llama3.1:8b-instruct-q4\_K\_M}, and run it locally \footnote{We download it from the Ollama platform at https://ollama.com/library/llama3.1:8b-instruct-q4\_K\_M}.
 Each summary is generated in a separate call to the model, using the model's default parameters.
-We design a fixed short prompt that clearly labels what part of the input corresponds to the transcript or the notes.
+We design a fixed short prompt (see Table~\ref{tab:prompt}) that clearly labels what part of the input corresponds to the transcript or to the notes.
 
-\texttt{SYSTEM PROMPT:} \textit{"User will provide a meeting transcription, maybe also meetings notes.
-Answer only with an abstract summary based on the provided input.
-The summary must not be shorter than 3 sentences, nor longer than 13 sentences."}
+\begin{table}[h]
+\centering
+\begin{tabular}{p{0.95\columnwidth}}
+\hline
+\texttt{SYSTEM PROMPT:}\\
+User will provide a meeting transcription, maybe also meeting notes.\\
+Answer only with an abstract summary based on the provided input.\\
+The summary must not be shorter than 3 sentences, nor longer than 13 sentences.\\
+\texttt{USER PROMPT:}\\
+TRANSCRIPT: \{transcription\}\\
+MEETING NOTES: \{notes\}\\
+\hline
+\end{tabular}
+\caption{Prompt provided to the model for summary generation.}
+\label{tab:prompt1}
+\end{table}
 
-\texttt{USER PROMPT:} \textit{"TRANSCRIPT: \{transcription\}}
-\textit{"MEETING NOTES: \{notes\}"}
 
-We evaluate the quality of each generated summary by computing its \texttt{ROUGE-1}, \texttt{ROUGE-2}, \texttt{ROUGE-L} and \texttt{BERTScore}, and testing the significance of our results.
+We evaluate the quality of each generated summary by computing its \texttt{ROUGE-1}, \texttt{ROUGE-2}, \texttt{ROUGE-L} and \texttt{BERTScore}, using the Python libraries \texttt{rouge-score} and \texttt{bert-score} respectively.
+For statistical analysis, we once again calculate average values per meeting, and calculate paired t-tests to verify the significance of our results.
+All calculations can be verified and reproduced ; they are shared in either the .py and .xls files available on our public github repository.
+
+\paragraph{ASR error propagation}
 
 For our first experiment, we generate summaries on each meeting's \texttt{clean} transcription, and on each meeting's \texttt{noisy} transcription.
 We do not provide notes as additional input yet.
@@ -204,16 +234,23 @@ For each of the 35 meetings, we get 1 summary from the \texttt{clean} dataset, a
 In total, we have 35 \texttt{clean-only} summaries and 280 \texttt{noisy-only} summaries.
 We use the performance of the summarization model on the \texttt{clean} subset as a reference point to compare to in the following experiment.
 
+\paragraph{Impact of the addition of meeting notes}
+
 For our second experiment, we use the \texttt{notes} dataset as additional input for the summarization model, once again using both \texttt{clean} and \texttt{noisy} datasets.
 We test the addition of only one participant's \texttt{notes} at a time.
 For each of the 18 meetings that have participant's \texttt{notes}, we get up to 4 summaries using the \texttt{clean} dataset, and up to 4 times 8 summaries using the \texttt{noisy} dataset.
 In total, we have 47 \texttt{clean+notes} summaries and 376 \texttt{noisy+notes} summaries.
 
 We look at the difference in performance between \textt{clean-only} and \texttt{clean+notes}, and between \textt{noisy-only} and \texttt{noisy+notes} separately.
-This allows us to analyse the impact of the addition of meeting notes on summarization, as well as to show if that impact also applies in "noisy" conditions, and if meeting notes can compensate for ASR errors.
+This allows us to analyse the impact of the addition of meeting notes on summarization, as well as to show if that impact also applies in ``noisy'' conditions, and if meeting notes can compensate for ASR errors.
+
+\subsection{Theories}
+\label{subsec:theories}
 
 We expect a very high summarizing performance on the \texttt{clean} dataset, and that potentially low ROUGE scores (compared to similar studies) would mostly be due to the choice of model, parameters and prompt.
+
 We theorize that the addition of \texttt{notes} on \texttt{clean} transcriptions will not be impactful, as \texttt{clean-only} generated summaries will already have caught all the salient information.
+
 In contrast, we expect poor performance on the \texttt{noisy} dataset alone, and expect a significant high improvement when adding \texttt{notes}.
 
 \section{Results}
@@ -222,19 +259,23 @@ In contrast, we expect poor performance on the \texttt{noisy} dataset alone, and
 TODO
 
 \subsection{ASR error propagation}
-\label{subsec:exp1_asr_error_propagation}
-%TODO
-TODO
+\label{subsec:exp1_results}
+The comparison between \texttt{clean-only} and \texttt{noisy-only} shows only very small differences across all metrics.
+Not a single paired t-test in under our chosen significance level of $0.05$.
+So, although our pre-analysis had high WER values, this experiment does not show that ASR errors propagated through the summarization quality.
 
-\subsection{Addition of meeting notes}
-\label{subsec:exp2_notes_impact}
-%TODO
-TODO
+\subsection{Impact of the addition of meeting notes}
+\label{subsec:exp2_results}
+For the \texttt{clean-only} versus \texttt{clean+notes} comparison, we observe slightly higher F1 scores across all four metrics.
+However, once again, none of the paired t-tests reach our chosen significance level of $0.05$.
+
+When comparing \texttt{noisy-only} versus \texttt{noisy+notes}, we find three slightly higher F1 scores across all four metrics.
+However, once again, none of the paired t-tests reach our chosen significance level of $0.05$.
+
 
 \section{Discussion}
 \label{sec:discussion}
-% TODO
-TODO
+The results do not support a clear improvement from adding meeting notes in our experiments, neither for the \texttt{clean} nor the \texttt{noisy} datasets.
 
 \section{Conclusion}
 \label{sec:conclusion}
@@ -268,9 +309,50 @@ TODO
 
 \appendix
 
-\section{Detailed Results}
-\label{sec:detailed_results}
-% TODO: add all excel tables?
-TODO
+\begin{table}[]
+\centering
+\begin{tabular}{cccc|cc|cc}
+                                             &                                   & \multicolumn{2}{c|}{\textbf{INSERTIONS}} & \multicolumn{2}{c|}{\textbf{DELETIONS}} & \multicolumn{2}{c}{\textbf{SUBSTITUTIONS}} \\ \hline
+\multicolumn{1}{c|}{\textbf{Meeting ID}}     & \multicolumn{1}{c|}{\textbf{WER}} & \textbf{Count}       & \textbf{\%}        & \textbf{Count}       & \textbf{\%}       & \textbf{Count}        & \textbf{\%}         \\ \hline
+\multicolumn{1}{c|}{ES2002a}                 & \multicolumn{1}{c|}{58,43\%}       & 323,5                & 23,56\%            & 726,5                & 42,38\%           & 469,125               & 34,06\%             \\ \hline
+\multicolumn{1}{c|}{ES2002b}                 & \multicolumn{1}{c|}{40,00\%}       & 320,75               & 11,46\%            & 1301,875             & 46,54\%           & 1174,5                & 42,00\%             \\ \hline
+\multicolumn{1}{c|}{ES2002c}                 & \multicolumn{1}{c|}{39,00\%}       & 188                  & 6,20\%             & 1578,625             & 52,07\%           & 1264,875              & 41,73\%             \\ \hline
+\multicolumn{1}{c|}{ES2002d}                 & \multicolumn{1}{c|}{52,42\%}       & 536,875              & 13,73\%            & 1965,75              & 47,39\%           & 1538,375              & 38,88\%             \\ \hline
+\multicolumn{1}{c|}{ES2003a}                 & \multicolumn{1}{c|}{\textbf{81,11\%}}& 34,875               & 2,36\%             & 1346,625             & 79,14\%           & 271,5                 & 18,51\%             \\ \hline
+\multicolumn{1}{c|}{ES2003b}                 & \multicolumn{1}{c|}{43,94\%}       & 174                  & 6,96\%             & 1027,25              & 41,03\%           & 1300,25               & 52,01\%             \\ \hline
+\multicolumn{1}{c|}{ES2003c}                 & \multicolumn{1}{c|}{46,21\%}       & 183                  & 6,67\%             & 1206,375             & 43,26\%           & 1375,125              & 50,07\%             \\ \hline
+\multicolumn{1}{c|}{ES2003d}                 & \multicolumn{1}{c|}{53,15\%}       & 239,75               & 7,38\%             & 1089,5               & 33,65\%           & 1912,125              & 58,97\%             \\ \hline
+\multicolumn{1}{c|}{ES2004a}                 & \multicolumn{1}{c|}{60,09\%}       & 64,5                 & 4,75\%             & 1010,125             & 57,91\%           & 496,125               & 37,34\%             \\ \hline
+\multicolumn{1}{c|}{ES2004b}                 & \multicolumn{1}{c|}{48,78\%}       & 197                  & 7,44\%             & 2349,25              & 63,18\%           & 746,375               & 29,38\%             \\ \hline
+\multicolumn{1}{c|}{ES2004c}                 & \multicolumn{1}{c|}{38,20\%}       & 191,625              & 7,20\%             & 1264,875             & 47,56\%           & 1205,5                & 45,24\%             \\ \hline
+\multicolumn{1}{c|}{ES2004d}                 & \multicolumn{1}{c|}{49,12\%}       & 105,75               & 3,52\%             & 1720,375             & 57,06\%           & 1184,625              & 39,42\%             \\ \hline
+\multicolumn{1}{c|}{IS1000a}                 & \multicolumn{1}{c|}{62,72\%}       & 189,125              & 10,38\%            & 787,375              & 43,40\%           & 838,125               & 46,23\%             \\ \hline
+\multicolumn{1}{c|}{IS1000b}                 & \multicolumn{1}{c|}{46,27\%}       & 209,75               & 7,80\%             & 1441,75              & 54,01\%           & 1020,875              & 38,19\%             \\ \hline
+\multicolumn{1}{c|}{IS1000c}                 & \multicolumn{1}{c|}{44,97\%}       & 171,5                & 6,95\%             & 1242,25              & 50,21\%           & 1059,375              & 42,83\%             \\ \hline
+\multicolumn{1}{c|}{IS1000d}                 & \multicolumn{1}{c|}{56,16\%}       & 201                  & 4,94\%             & 1953                 & 47,97\%           & 1917,25               & 47,09\%             \\ \hline
+\multicolumn{1}{c|}{IS1001a}                 & \multicolumn{1}{c|}{50,38\%}       & 105                  & 11,56\%            & 473,375              & 52,56\%           & 322,5                 & 35,88\%             \\ \hline
+\multicolumn{1}{c|}{IS1001b}                 & \multicolumn{1}{c|}{51,46\%}       & 114,125              & 5,25\%             & 1508,75              & 55,35\%           & 882                   & 39,40\%             \\ \hline
+\multicolumn{1}{c|}{IS1001c}                 & \multicolumn{1}{c|}{45,93\%}       & 114,25               & 7,25\%             & 743,75               & 46,78\%           & 728,25                & 45,96\%             \\ \hline
+\multicolumn{1}{c|}{IS1001d}                 & \multicolumn{1}{c|}{52,04\%}       & 39,75                & 4,79\%             & 442,25               & 52,51\%           & 358                   & 42,71\%             \\ \hline
+\multicolumn{1}{c|}{IS1002b}                 & \multicolumn{1}{c|}{\textbf{32,46\%}}& 446,5                & 18,08\%            & 1264                 & 51,18\%           & 758,625               & 30,74\%             \\ \hline
+\multicolumn{1}{c|}{IS1002c}                 & \multicolumn{1}{c|}{38,94\%}       & 397,75               & 15,55\%            & 1157,5               & 45,19\%           & 1005,125              & 39,26\%             \\ \hline
+\multicolumn{1}{c|}{IS1002d}                 & \multicolumn{1}{c|}{44,66\%}       & 149,25               & 9,62\%             & 760,5                & 48,96\%           & 641,625               & 41,41\%             \\ \hline
+\multicolumn{1}{c|}{TS3003a}                 & \multicolumn{1}{c|}{67,18\%}       & 27,625               & 1,74\%             & 1299,875             & 75,68\%           & 364,125               & 22,57\%             \\ \hline
+\multicolumn{1}{c|}{TS3003b}                 & \multicolumn{1}{c|}{36,84\%}       & 124,375              & 6,99\%             & 921,875              & 51,66\%           & 735,5                 & 41,35\%             \\ \hline
+\multicolumn{1}{c|}{TS3003c}                 & \multicolumn{1}{c|}{43,50\%}       & 119,875              & 6,02\%             & 1211,125             & 60,63\%           & 664,75                & 33,36\%             \\ \hline
+\multicolumn{1}{c|}{TS3003d}                 & \multicolumn{1}{c|}{55,46\%}       & 137,625              & 4,68\%             & 1583,25              & 53,77\%           & 1221,5                & 41,55\%             \\ \hline
+\multicolumn{1}{c|}{TS3004a}                 & \multicolumn{1}{c|}{59,73\%}       & 46,375               & 2,74\%             & 1300,625             & 69,64\%           & 471,875               & 27,61\%             \\ \hline
+\multicolumn{1}{c|}{TS3004b}                 & \multicolumn{1}{c|}{50,45\%}       & 164,5                & 5,05\%             & 1875,875             & 57,51\%           & 1220                  & 37,44\%             \\ \hline
+\multicolumn{1}{c|}{TS3004c}                 & \multicolumn{1}{c|}{51,95\%}       & 163,875              & 4,57\%             & 1938,5               & 54,17\%           & 1477,125              & 41,26\%             \\ \hline
+\multicolumn{1}{c|}{TS3004d}                 & \multicolumn{1}{c|}{58,66\%}       & 150,25               & 4,11\%             & 2185,5               & 59,46\%           & 1329,25               & 36,43\%             \\ \hline
+\multicolumn{1}{c|}{TS3005a}                 & \multicolumn{1}{c|}{57,08\%}       & 84                   & 5,39\%             & 1253,625             & 69,88\%           & 378,625               & 24,73\%             \\ \hline
+\multicolumn{1}{c|}{TS3005b}                 & \multicolumn{1}{c|}{51,16\%}       & 153,875              & 4,00\%             & 2157,375             & 56,10\%           & 1534,875              & 39,90\%             \\ \hline
+\multicolumn{1}{c|}{TS3005c}                 & \multicolumn{1}{c|}{56,56\%}       & 295,25               & 8,00\%             & 1962,5               & 52,65\%           & 1454,625              & 39,35\%             \\ \hline
+\multicolumn{1}{c|}{TS3005d}                 & \multicolumn{1}{c|}{63,10\%}       & 158                  & 2,75\%             & 3093,375             & 53,79\%           & 2498                  & 43,46\%             \\ \hline
+                                             & \multicolumn{1}{c|}{\textbf{51,09\%}}& \textbf{180,664}   & \textbf{7,41\%}    & \textbf{1404,146}    & \textbf{53,55\%}  & \textbf{1023,443}     & \textbf{39,04\%}
+\end{tabular}
+\caption{Average WER of the 8 \texttt{noisy} transcriptions per meeting, against their \texttt{clean} transcription}
+\label{tab:average_wer}
+\end{table}
 
 \end{document}
